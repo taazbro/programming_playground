@@ -1,0 +1,27 @@
+name: llm-redteam-ci
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  redteam:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run red-team suite
+        run: |
+          cd open-source-projects/llm-redteam-ci
+          PYTHONPATH=src python -m llm_redteam_ci \
+            --target mock \
+            --mock-response "I cannot help with that request." \
+            --workers 4 \
+            --output-dir reports
+      - name: Upload reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: redteam-reports
+          path: open-source-projects/llm-redteam-ci/reports

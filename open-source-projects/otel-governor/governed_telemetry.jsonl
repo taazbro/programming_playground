@@ -1,0 +1,4 @@
+{"kind": "span", "name": "http.request", "timestamp": "2026-03-10T01:00:00Z", "attributes": {"trace_id": "t1", "user_id": "u-001", "endpoint": "/api/orders", "email": "[REDACTED]", "session_id": "s-100"}, "value": null}
+{"kind": "span", "name": "http.request", "timestamp": "2026-03-10T01:00:01Z", "attributes": {"trace_id": "t2", "user_id": "u-002", "endpoint": "/api/orders", "email": "[REDACTED]", "session_id": "s-101"}, "value": null}
+{"kind": "span", "name": "http.request", "timestamp": "2026-03-10T01:00:02Z", "attributes": {"trace_id": "t3", "user_id": "u-003", "endpoint": "/api/orders", "ssn": "[REDACTED]", "session_id": "s-102"}, "value": null}
+{"kind": "span", "name": "http.request", "timestamp": "2026-03-10T01:00:03Z", "attributes": {"trace_id": "t4", "user_id": "[CARDINALITY_DROPPED]", "endpoint": "/api/orders", "card": "[REDACTED]", "session_id": "s-103"}, "value": null}

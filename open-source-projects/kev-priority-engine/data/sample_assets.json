@@ -1,0 +1,32 @@
+{
+  "assets": [
+    {
+      "asset_id": "asset-prod-api",
+      "name": "prod-api",
+      "criticality": 0.95,
+      "internet_exposed": true,
+      "business_owner": "payments"
+    },
+    {
+      "asset_id": "asset-internal-crm",
+      "name": "internal-crm",
+      "criticality": 0.8,
+      "internet_exposed": false,
+      "business_owner": "revenue-ops"
+    },
+    {
+      "asset_id": "asset-k8s-nodepool",
+      "name": "k8s-nodepool",
+      "criticality": 0.9,
+      "internet_exposed": false,
+      "business_owner": "platform"
+    },
+    {
+      "asset_id": "asset-legacy-vpn",
+      "name": "legacy-vpn",
+      "criticality": 0.7,
+      "internet_exposed": true,
+      "business_owner": "it"
+    }
+  ]
+}

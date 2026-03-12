@@ -1,0 +1,44 @@
+{
+  "findings": [
+    {
+      "finding_id": "F-1001",
+      "asset_id": "asset-prod-api",
+      "cve": "CVE-2023-34362",
+      "cvss": 9.8,
+      "reachable": true,
+      "days_open": 11
+    },
+    {
+      "finding_id": "F-1002",
+      "asset_id": "asset-internal-crm",
+      "cve": "CVE-2021-44228",
+      "cvss": 10.0,
+      "reachable": false,
+      "days_open": 390
+    },
+    {
+      "finding_id": "F-1003",
+      "asset_id": "asset-k8s-nodepool",
+      "cve": "CVE-2024-21626",
+      "cvss": 8.8,
+      "reachable": true,
+      "days_open": 25
+    },
+    {
+      "finding_id": "F-1004",
+      "asset_id": "asset-legacy-vpn",
+      "cve": "CVE-2019-19781",
+      "cvss": 9.8,
+      "reachable": true,
+      "days_open": 1200
+    },
+    {
+      "finding_id": "F-1005",
+      "asset_id": "asset-prod-api",
+      "cve": "CVE-2022-12345",
+      "cvss": 6.5,
+      "reachable": false,
+      "days_open": 40
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "input_records": 6,
+  "emitted_records": 4,
+  "dropped_records": 2,
+  "redacted_fields_total": 4,
+  "cardinality_events_total": 1,
+  "estimated_cost_usd": 6.3e-05
+}
